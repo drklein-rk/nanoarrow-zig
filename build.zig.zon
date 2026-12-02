@@ -3,8 +3,8 @@
     .version = "0.10.0-SNAPSHOT",
     .dependencies = .{
         .upstream = .{
-            .url = "https://github.com/apache/arrow-nanoarrow/archive/9624d31a49228406b54895b2ebc188675311b910.tar.gz",
-            .hash = "N-V-__8AAE0YZQBBgqaiskUMgzerqchPvKjxW9mLgpiKwf1s",
+            .url = "https://github.com/apache/arrow-nanoarrow/archive/c1fdc8e6a4765799d56852995a0a9481467ea042.tar.gz",
+            .hash = "N-V-__8AAOyZZQAO31pEGA1s_VWf_5tpXTjNjACfYbMTmpmx",
         },
         .zstd = .{
             .url = "git+https://github.com/allyourcodebase/zstd.git?ref=1.5.7-2#4ccb01e6fceae86fb9fe36c60b8a103cdc058155",

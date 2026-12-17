@@ -1,10 +1,10 @@
 .{
     .name = .nanoarrow_zig,
-    .version = "0.10.0-SNAPSHOT",
+    .version = "0.10.0-0",
     .dependencies = .{
         .upstream = .{
-            .url = "https://github.com/apache/arrow-nanoarrow/archive/df87104dfbba4b2aa2e589782eee0390c5ae4af6.tar.gz",
-            .hash = "N-V-__8AAD6ZZgAfDKc6JAr8j3ioMGY3Ra1EHdqfXElmLHPl",
+            .url = "https://github.com/apache/arrow-nanoarrow/releases/download/apache-arrow-nanoarrow-0.10.0/apache-arrow-nanoarrow-0.10.0.tar.gz",
+            .hash = "N-V-__8AABj-nQAZWOnRWgfrHhDWBm-OvgIKa8S0OvCu0w9u",
         },
         .zstd = .{
             .url = "git+https://github.com/allyourcodebase/zstd.git?ref=1.5.7-2#4ccb01e6fceae86fb9fe36c60b8a103cdc058155",
